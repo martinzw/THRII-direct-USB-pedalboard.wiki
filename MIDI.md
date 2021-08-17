@@ -17,7 +17,10 @@ Often manufacturers deliver a "MIDI implementation chart" for their devices incl
 Yamaha and Line6 (integrated since 2013) do not publish their SysEx protocol for the THRII family however.
 
 For the classical THR-series some guys including me had quickly found out the protocol and programmed own apps for THR-control.
-Having used THR10 for years I had programmed a foot controller using SysEx already. But I sold my device and bought the new THR30II not knowing, that 
+Having used THR10 for years I had programmed a foot controller using SysEx already. 
+[Prototype for classic THR10 foot controller](https://github.com/martinzw/THRII-direct-USB-pedalboard/blob/main/foot_switch_proto.jpg?raw=true)
+
+But I sold my device and bought the new THR30II not knowing, that 
 unfortuntely a completely different communications protocol is working under the similar looking hood! 
 
 So i restarted from scratch. Yamaha denied sending me MIDI implementation charts. 
