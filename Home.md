@@ -8,6 +8,10 @@ Prototype:
 
 <img alt="Prototype of a THRII USB direct foot controller" src="https://github.com/martinzw/THRII-direct-USB-pedalboard/blob/main/Prototype_Pedal_THRII.jpg" width="300">
 
+Pedalboard almost finished:
+
+<img alt="THRII USB direct foot controller" src="https://github.com/martinzw/THRII-direct-USB-pedalboard/blob/main/Pedalboard_top1.jpg" width="300">
+
 
 
 
