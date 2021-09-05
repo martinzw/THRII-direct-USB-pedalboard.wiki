@@ -32,6 +32,8 @@ Should we reach the newly preselected patch now or (because SOLO was still activ
 
 As a lot of decisions like this had to be made, I created a [state diagram](State_Diagramm1.pdf) of the modes:
 
-<img alt="State Diagram of the User Interface" src="https://github.com/martinzw/THRII-direct-USB-pedalboard/blob/main/State_Diagram1.png" width="400">
+<img alt="State Diagram of the User Interface" src="https://github.com/martinzw/THRII-direct-USB-pedalboard/blob/main/State_Diagramm1.png" width="640">
+
+
 
 
