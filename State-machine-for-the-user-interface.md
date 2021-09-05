@@ -17,8 +17,6 @@ One "common" path could be:
 * Boot up and reach "actual local settings"
 * press "+1" / "-1", "+10" / "-10" to preselect a patch
 * press "PATCH" to activate the preselected patch
-* press "+1" / "-1", "+10" / "-10" again to preselect a different patch
-* press "PATCH" again to activate the different preselected patch
 
 But what should happen, if you e.g. use this path:
 * Boot up and reach "actual local settings"
@@ -28,7 +26,8 @@ But what should happen, if you e.g. use this path:
 * press "PATCH" again
 
 Should we reach the newly preselected patch now or (because SOLO was still activated) directly proceed to its solo mode?
-(In this case, I decided to go to the patch, not to its solo)
+or should we ignore the selection keys while in solo mode?
+(In this case, I decided to allow the selection keys an go to the patch, not to its solo)
 
 As a lot of decisions like this had to be made, I created a [state diagram](State_Diagramm1.pdf) of the modes:
 
