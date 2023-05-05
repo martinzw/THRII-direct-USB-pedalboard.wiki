@@ -13,8 +13,10 @@ Of course you could store all patches with just 70% Master Volume, to have enoug
 But in case, that was not done, "Bass", "Middle" and "Treble" are simultanously increased in this case to gain the missing percentage of volume increasement.
 
 If you press SOLO, either a "**dedicated SOLO**" is activated or, if none was prepared, a "**Volume SOLO**" is created.
-
-Pressing SOLO again brings back the normal patch, or if no patch is active, the normal volume of the actual settings, before the volume solo was applied.
+At the moment, because of the structure of the file "patches.txt" it is only possible to leave the last 5 patches without a "**dedicated SOLO**".
+I plan to change the structure in future, so that 10 patches will form a group an each patch can be left without a dedicated solo.
+<br/>
+Pressing SOLO again brings back the normal patch, or if no patch is active, the normal volume of the actual settings, before the "**Volume SOLO**" was applied.
 
  
 
