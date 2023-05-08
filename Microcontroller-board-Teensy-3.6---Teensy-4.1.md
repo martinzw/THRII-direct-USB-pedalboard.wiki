@@ -11,7 +11,7 @@ There are some "must have" features for this controller board.
 I first used an **Arduino Due** , but it was not really satisfying, because the USB-Host library is not working stable and fast enough. On the other hand it has got a hardware debugging feature - that helped me a lot.
 But the **Arduino Due** uses an ARM Cortex controller, that is running out, so it will not be available any more anyway.
 
-The game changer was finally the **Teensy 3.6** , mainly because of Paul Stoffregen's specialized USB-Host lib rary. It is small form factor and astonishingly fast an rich of RAM and features.
+The game changer was finally the **Teensy 3.6** , mainly because of Paul Stoffregen's specialized USB-Host library. It is small form factor and astonishingly fast an rich of RAM and features.
 The only thing, it's creator Paul Stoffregen does not want to integrate is a hardware debug feature, which i miss very much.
 
 At 2023 this **Teensy 3.6** is not on stock.
